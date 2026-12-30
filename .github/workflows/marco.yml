@@ -1,1 +1,35 @@
-bmFtZTogQnVpbGQgbWFyY28uanNvbgoKb246CiAgc2NoZWR1bGU6CiAgICAtIGNyb246ICIwIDIwICogKiAqIiAgICMgMDQ6MDAg5YyX5Lqs5pe26Ze0CiAgd29ya2Zsb3dfZGlzcGF0Y2g6CiAgcHVzaDoKICAgIGJyYW5jaGVzOiBbbWFyY29dCiAgICBwYXRoczoKICAgICAgLSAibWFyY28vKioiCiAgICAgIC0gIi5naXRodWIvd29ya2Zsb3dzL21hcmNvLnltbCIKCnBlcm1pc3Npb25zOgogIGNvbnRlbnRzOiB3cml0ZQoKam9iczoKICBidWlsZDoKICAgIHJ1bnMtb246IHVidW50dS1sYXRlc3QKICAgIHN0ZXBzOgogICAgICAtIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgcmVmOiBtYXJjbwogICAgICAtIHVzZXM6IGFjdGlvbnMvc2V0dXAtcHl0aG9uQHY1CiAgICAgICAgd2l0aDoKICAgICAgICAgIHB5dGhvbi12ZXJzaW9uOiAiMy4xMiIKICAgICAgLSBuYW1lOiBCdWlsZAogICAgICAgIHJ1bjogcHl0aG9uMyBtYXJjby9idWlsZC5weQogICAgICAtIG5hbWU6IENvbW1pdAogICAgICAgIHJ1bjogfAogICAgICAgICAgZ2l0IGNvbmZpZyB1c2VyLm5hbWUgImdpdGh1Yi1hY3Rpb25zW2JvdF0iCiAgICAgICAgICBnaXQgY29uZmlnIHVzZXIuZW1haWwgIjQxODk4MjgyK2dpdGh1Yi1hY3Rpb25zW2JvdF1AdXNlcnMubm9yZXBseS5naXRodWIuY29tIgogICAgICAgICAgZ2l0IGFkZCBkb2NzL21hcmNvLmpzb24KICAgICAgICAgIGdpdCBkaWZmIC0tY2FjaGVkIC0tcXVpZXQgJiYgZWNobyAibm8gY2hhbmdlIiAmJiBleGl0IDAKICAgICAgICAgIGdpdCBjb21taXQgLW0gIuabtOaWsCBtYXJjby5qc29uICQoZGF0ZSArJVklbSVkJUglTSkiCiAgICAgICAgICBnaXQgcHVzaAo=
+name: Build marco.json
+
+on:
+  schedule:
+    - cron: "0 20 * * *"   # 04:00 北京时间
+  workflow_dispatch:
+  push:
+    branches: [marco]
+    paths:
+      - "marco/**"
+      - ".github/workflows/marco.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: marco
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build
+        run: python3 marco/build.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/marco.json
+          git diff --cached --quiet && echo "no change" && exit 0
+          git commit -m "更新 marco.json $(date +%Y%m%d%H%M)"
+          git push

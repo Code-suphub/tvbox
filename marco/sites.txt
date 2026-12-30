@@ -1,1 +1,49 @@
-IyDnsr7pgInnq5nngrnnmb3lkI3ljZUg4oCU4oCUIOS4gOihjOS4gOS4qu+8jOmAkOWtl+WvueW6lCBxaXN0L3R2Ym94IGRpYW5zaGkuanNvbiDph4znmoQgc2l0ZXNbXS5uYW1lCiMg5oOz5Yqg56uZ54K55bCx5b6A5LiL6Z2i5Yqg5ZCN5a2X77yM5oOz5Yig5bCx5Yig5o6J6YKj5LiA6KGM77yM54S25ZCO6YeN6LeRIG1hcmNvLeeyvumAiS3mnoTlu7rohJrmnKwucHkKIyDpobrluo8gPSBNYXJjb01vdmllIOmHjOermeeCueWIl+ihqOeahOaYvuekuumhuuW6jwoKIyDigJTigJQg5pCc57SiIC8g6YWN572uIOKAlOKAlArmkJzntKIg4oCiIOixhueTowrphY3nva4g4oCiIOS4reW/gwoKIyDigJTigJQg5b2x6KeG56uZ54K577yIanMgLyBweSDniKzomavvvInigJTigJQK6Iy25p2v54uQIOKAoiBjdXBmb3guaW4K5Y6C6ZW/IOKAoiDlvbHop4YK5Y2O5pWwIOKAoiDlvbHop4YK5ZiA5ZeS5b2x6KeGClRWQuS6keaSrQrph5HpmbUg4oCiIOW9seinhgrnvZHpo57njKsKCiMg4oCU4oCUIOW9seinhuebtOi/nua6kO+8iG1hY2NtcyBhcGnvvIzmnIDnqLPvvInigJTigJQK5b2x6KeGIOKAoiDph4/lrZBb55u06L+eXQrlvbHop4Yg4oCiIOmdnuWHoVvnm7Tov55dCuW9seinhiDigKIg5pif5YWJNEtb55u06L+eXQrlvbHop4Yg4oCiIOWkqea2rwrlvbHop4Yg4oCiIOaatOmiqFvnm7Tov55dCuW9seinhiDigKIg5pyA5aSnCuW9seinhiDigKIg6a2U6YO9CuW9seinhiDigKIg5peg5bC9CuW9seinhiDigKIg57Si5bC8W+ebtOi/nl0K5b2x6KeGIOKAoiDmnoHpgJ9b55u06L+eXQrlvbHop4Yg4oCiIOW3qOmHjwrlvbHop4Yg4oCiIOeUteW9seWkqeWgggoKIyDigJTigJQgNEsgLyDnn63liacgLyDnvZHnm5ggLyDmkJznm5ggLyDkvZPogrIg4oCU4oCUCueOqeWBtiDigKIgNEsK5b+r5pigIOKAoiA0SwrnuqLmnpwg4oCiIOefreWJpwrkuIPnjKsg4oCiIOefreWJpwrpmL/ph4wg4oCiIOS6keebmArlpLjlhYsg4oCiIOe9keebmArnm5jmkJwg4oCiIOaQnOe0ogrop4Xnm5gg4oCiIOaQnOe0ogo4OCDigKIg55yL55CDCumjnueQgyDigKIg5L2T6IKyCgojIOKAlOKAlCDlrpjmupAg4oCU4oCUCuWumOa6kCDigKIg6IW+6K6vCuWumOa6kCDigKIg54ix5aWH6Im6CuWumOa6kCDigKIg5LyY6YW3CuWumOa6kCDigKIg6IqS5p6cCuWumOa6kCDigKIgMzYwCg==
+# 精选站点白名单 —— 一行一个，逐字对应 qist/tvbox dianshi.json 里的 sites[].name
+# 想加站点就往下面加名字，想删就删掉那一行，然后重跑 marco-精选-构建脚本.py
+# 顺序 = MarcoMovie 里站点列表的显示顺序
+
+# —— 搜索 / 配置 ——
+搜索 • 豆瓣
+配置 • 中心
+
+# —— 影视站点（js / py 爬虫）——
+茶杯狐 • cupfox.in
+厂长 • 影视
+华数 • 影视
+嘀嗒影视
+TVB云播
+金陵 • 影视
+网飞猫
+
+# —— 影视直连源（maccms api，最稳）——
+影视 • 量子[直连]
+影视 • 非凡[直连]
+影视 • 星光4K[直连]
+影视 • 天涯
+影视 • 暴風[直连]
+影视 • 最大
+影视 • 魔都
+影视 • 无尽
+影视 • 索尼[直连]
+影视 • 极速[直连]
+影视 • 巨量
+影视 • 电影天堂
+
+# —— 4K / 短剧 / 网盘 / 搜盘 / 体育 ——
+玩偶 • 4K
+快映 • 4K
+红果 • 短剧
+七猫 • 短剧
+阿里 • 云盘
+夸克 • 网盘
+盘搜 • 搜索
+觅盘 • 搜索
+88 • 看球
+飞球 • 体育
+
+# —— 官源 ——
+官源 • 腾讯
+官源 • 爱奇艺
+官源 • 优酷
+官源 • 芒果
+官源 • 360

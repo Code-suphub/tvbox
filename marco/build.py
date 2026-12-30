@@ -1,1 +1,60 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLmr4/lpKnku44gcWlzdCDplZzlg4/mipMgZGlhbnNoaS5qc29uIC0+IOaMiSBzaXRlcy50eHQg55m95ZCN5Y2V6KOB5YmqIC0+IOaUueaIkOWPr+ebtOi/nuWcsOWdgCAtPiDovpPlh7ogZG9jcy9tYXJjby5qc29uIiIiCmltcG9ydCBqc29uLCBvcywgcmUsIHN5cywgdXJsbGliLnBhcnNlLCB1cmxsaWIucmVxdWVzdAoKQkFTRSA9ICdodHRwczovL3Fpc3Qud3lmYy5xenouaW8vJwpIRVJFID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpClJPT1QgPSBvcy5wYXRoLmRpcm5hbWUoSEVSRSkKV0hJVEVMSVNUID0gb3MucGF0aC5qb2luKEhFUkUsICdzaXRlcy50eHQnKQpPVVQgPSBvcy5wYXRoLmpvaW4oUk9PVCwgJ2RvY3MnLCAnbWFyY28uanNvbicpClVBID0geydVc2VyLUFnZW50JzogJ01hcmNvTW92aWUvMC43LjYnfQoKCmRlZiBmZXRjaCh1cmwpOgogICAgcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1cmwsIGhlYWRlcnM9VUEpCiAgICB3aXRoIHVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLCB0aW1lb3V0PTQwKSBhcyByOgogICAgICAgIHJldHVybiByLnJlYWQoKQoKCmRlZiBhYnNvbHV0aXplKGFwaSk6CiAgICByZXR1cm4gQkFTRSArIHVybGxpYi5wYXJzZS5xdW90ZShhcGlbMjpdLCBzYWZlPScvJykgaWYgYXBpLnN0YXJ0c3dpdGgoJy4vJykgZWxzZSBhcGkKCgpkZWYgbWFpbigpOgogICAgbmFtZXMgPSBbbC5zdHJpcCgpIGZvciBsIGluIG9wZW4oV0hJVEVMSVNULCBlbmNvZGluZz0ndXRmLTgnKQogICAgICAgICAgICAgaWYgbC5zdHJpcCgpIGFuZCBub3QgbC5zdHJpcCgpLnN0YXJ0c3dpdGgoJyMnKV0KICAgIGNmZyA9IGpzb24ubG9hZHMoZmV0Y2goQkFTRSArICdkaWFuc2hpLmpzb24nKS5kZWNvZGUoJ3V0Zi04JykpCiAgICBieV9uYW1lID0geyhzLmdldCgnbmFtZScpIG9yICcnKS5zdHJpcCgpOiBzIGZvciBzIGluIGNmZy5nZXQoJ3NpdGVzJywgW10pfQogICAga2VwdCwgbWlzc2luZyA9IFtdLCBbXQogICAgZm9yIG4gaW4gbmFtZXM6CiAgICAgICAgKGtlcHQgaWYgbiBpbiBieV9uYW1lIGVsc2UgbWlzc2luZykuYXBwZW5kKGJ5X25hbWUuZ2V0KG4sIG4pKQogICAgZm9yIG0gaW4gbWlzc2luZzoKICAgICAgICBwcmludCgnbWlzc2luZzonLCBtKQoKICAgIGZvciBzIGluIGtlcHQ6CiAgICAgICAgc1snYXBpJ10gPSBhYnNvbHV0aXplKHN0cihzLmdldCgnYXBpJywgJycpKSkKICAgICAgICBlID0gcy5nZXQoJ2V4dCcpCiAgICAgICAgaWYgaXNpbnN0YW5jZShlLCBzdHIpIGFuZCAnLi8nIGluIGU6CiAgICAgICAgICAgIHNbJ2V4dCddID0gZS5yZXBsYWNlKCcuLycsIEJBU0UpCiAgICAgICAgZWxpZiBpc2luc3RhbmNlKGUsIGxpc3QpOgogICAgICAgICAgICBzWydleHQnXSA9IFthYnNvbHV0aXplKHgpIGlmIGlzaW5zdGFuY2UoeCwgc3RyKSBhbmQgeC5zdGFydHN3aXRoKCcuLycpIGVsc2UgeCBmb3IgeCBpbiBlXQoKICAgIHNwaWRlciA9IGNmZy5nZXQoJ3NwaWRlcicsICcnKQogICAgaWYgc3BpZGVyLnN0YXJ0c3dpdGgoJy4vJyk6CiAgICAgICAgcCA9IHNwaWRlci5zcGxpdCgnOycpOyBwWzBdID0gYWJzb2x1dGl6ZShwWzBdKTsgc3BpZGVyID0gJzsnLmpvaW4ocCkKCiAgICBvdXQgPSB7J3NwaWRlcic6IHNwaWRlciwgJ3dhbGxwYXBlcic6IGNmZy5nZXQoJ3dhbGxwYXBlcicsICcnKSwgJ3NpdGVzJzoga2VwdCwKICAgICAgICAgICAncGFyc2VzJzogY2ZnLmdldCgncGFyc2VzJywgW10pLCAnZmxhZ3MnOiBjZmcuZ2V0KCdmbGFncycsIFtdKSwKICAgICAgICAgICAnZG9oJzogY2ZnLmdldCgnZG9oJywgW10pLCAncnVsZXMnOiBjZmcuZ2V0KCdydWxlcycsIFtdKSwgJ2Fkcyc6IGNmZy5nZXQoJ2FkcycsIFtdKX0KICAgIGlmIGNmZy5nZXQoJ2Rhbm1ha3UnKToKICAgICAgICBvdXRbJ2Rhbm1ha3UnXSA9IGNmZ1snZGFubWFrdSddCgogICAgb3MubWFrZWRpcnMob3MucGF0aC5kaXJuYW1lKE9VVCksIGV4aXN0X29rPVRydWUpCiAgICB3aXRoIG9wZW4oT1VULCAndycsIGVuY29kaW5nPSd1dGYtOCcpIGFzIGY6CiAgICAgICAganNvbi5kdW1wKG91dCwgZiwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MSkKICAgIHByaW50KGYne2xlbihrZXB0KX0ve2xlbihjZmcuZ2V0KCJzaXRlcyIsIFtdKSl9IHNpdGVzIC0+IHtPVVR9JykKICAgIHJldHVybiAwIGlmIGtlcHQgZWxzZSAxCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIHN5cy5leGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+"""每天从 qist 镜像抓 dianshi.json -> 按 sites.txt 白名单裁剪 -> 改成可直连地址 -> 输出 docs/marco.json"""
+import json, os, re, sys, urllib.parse, urllib.request
+
+BASE = 'https://qist.wyfc.qzz.io/'
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+WHITELIST = os.path.join(HERE, 'sites.txt')
+OUT = os.path.join(ROOT, 'docs', 'marco.json')
+UA = {'User-Agent': 'MarcoMovie/0.7.6'}
+
+
+def fetch(url):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return r.read()
+
+
+def absolutize(api):
+    return BASE + urllib.parse.quote(api[2:], safe='/') if api.startswith('./') else api
+
+
+def main():
+    names = [l.strip() for l in open(WHITELIST, encoding='utf-8')
+             if l.strip() and not l.strip().startswith('#')]
+    cfg = json.loads(fetch(BASE + 'dianshi.json').decode('utf-8'))
+    by_name = {(s.get('name') or '').strip(): s for s in cfg.get('sites', [])}
+    kept, missing = [], []
+    for n in names:
+        (kept if n in by_name else missing).append(by_name.get(n, n))
+    for m in missing:
+        print('missing:', m)
+
+    for s in kept:
+        s['api'] = absolutize(str(s.get('api', '')))
+        e = s.get('ext')
+        if isinstance(e, str) and './' in e:
+            s['ext'] = e.replace('./', BASE)
+        elif isinstance(e, list):
+            s['ext'] = [absolutize(x) if isinstance(x, str) and x.startswith('./') else x for x in e]
+
+    spider = cfg.get('spider', '')
+    if spider.startswith('./'):
+        p = spider.split(';'); p[0] = absolutize(p[0]); spider = ';'.join(p)
+
+    out = {'spider': spider, 'wallpaper': cfg.get('wallpaper', ''), 'sites': kept,
+           'parses': cfg.get('parses', []), 'flags': cfg.get('flags', []),
+           'doh': cfg.get('doh', []), 'rules': cfg.get('rules', []), 'ads': cfg.get('ads', [])}
+    if cfg.get('danmaku'):
+        out['danmaku'] = cfg['danmaku']
+
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    with open(OUT, 'w', encoding='utf-8') as f:
+        json.dump(out, f, ensure_ascii=False, indent=1)
+    print(f'{len(kept)}/{len(cfg.get("sites", []))} sites -> {OUT}')
+    return 0 if kept else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())

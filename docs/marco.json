@@ -1,1 +1,993 @@
-ewogInNwaWRlciI6ICJodHRwczovL3Fpc3Qud3lmYy5xenouaW8vamFyL3NwaWRlci5qYXI7bWQ1OzU1MWY2ODhjYjAxMzQyMTllYjZiYjVhNTZlZTE4ZDVjIiwKICJ3YWxscGFwZXIiOiAiaHR0cHM6Ly93YWxscGFwZXItMXRnLnBhZ2VzLmRldi8iLAogInNpdGVzIjogWwogIHsKICAgImtleSI6ICJkcnB5X2pzX+ixhueToyIsCiAgICJuYW1lIjogIuaQnOe0oiDigKIg6LGG55OjIiwKICAgInR5cGUiOiAzLAogICAiYXBpIjogImh0dHBzOi8vcWlzdC53eWZjLnF6ei5pby9qcy8lRTglQjElODYlRTclOTMlQTMuanMiLAogICAic2VhcmNoYWJsZSI6IDEsCiAgICJxdWlja1NlYXJjaCI6IDAsCiAgICJjaGFuZ2VhYmxlIjogMAogIH0sCiAgewogICAia2V5IjogIumFjee9ruS4reW/gyIsCiAgICJuYW1lIjogIumFjee9riDigKIg5Lit5b+DIiwKICAgInR5cGUiOiAzLAogICAiYXBpIjogImNzcF9Db25maWciLAogICAic2VhcmNoYWJsZSI6IDAsCiAgICJjaGFuZ2VhYmxlIjogMCwKICAgImluZGV4cyI6IDAsCiAgICJzdHlsZSI6IHsKICAgICJ0eXBlIjogInJlY3QiLAogICAgInJhdGlvIjogMS41OTcKICAgfQogIH0sCiAgewogICAia2V5IjogImN1cGZveF9pbiIsCiAgICJuYW1lIjogIuiMtuadr+eLkCDigKIgY3VwZm94LmluIiwKICAgInR5cGUiOiAzLAogICAiYXBpIjogImh0dHBzOi8vcWlzdC53eWZjLnF6ei5pby9qcy8lRTglOEMlQjYlRTYlOUQlQUYlRTclOEIlOTAuanMiLAogICAic2VhcmNoYWJsZSI6IDEsCiAgICJxdWlja1NlYXJjaCI6IDEsCiAgICJmaWx0ZXJhYmxlIjogMCwKICAgImNoYW5nZWFibGUiOiAxLAogICAiaGVhZGVyIjogewogICAgIlVzZXItQWdlbnQiOiAiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEzNi4wLjAuMCBTYWZhcmkvNTM3LjM2IEVkZy8xMzYuMC4wLjAiCiAgIH0KICB9LAogIHsKICAgImtleSI6ICLljoLplb/lvbHop4YiLAogICAibmFtZSI6ICLljoLplb8g4oCiIOW9seinhiIsCiAgICJ0eXBlIjogMywKICAgImFwaSI6ICJodHRwczovL3Fpc3Qud3lmYy5xenouaW8vanMvJUU1JThFJTgyJUU5JTk1JUJGJUU4JUI1JTg0JUU2JUJBJTkwLmpzIiwKICAgInNlYXJjaGFibGUiOiAxLAogICAicXVpY2tTZWFyY2giOiAxLAogICAiZmlsdGVyYWJsZSI6IDAsCiAgICJjaGFuZ2VhYmxlIjogMQogIH0sCiAgewogICAia2V5IjogIuWNjuaVsCIsCiAgICJuYW1lIjogIuWNjuaVsCDigKIg5b2x6KeGIiwKICAgInR5cGUiOiAzLAogICAiYXBpIjogImh0dHBzOi8vcWlzdC53eWZjLnF6ei5pby9weS8lRTUlOEQlOEUlRTYlOTUlQjAucHkiLAogICAic2VhcmNoYWJsZSI6IDEsCiAgICJxdWlja1NlYXJjaCI6IDEsCiAgICJmaWx0ZXJhYmxlIjogMSwKICAgImNoYW5nZWFibGUiOiAxCiAgfSwKICB7CiAgICJrZXkiOiAiRGlkYWhkIiwKICAgIm5hbWUiOiAi5ZiA5ZeS5b2x6KeGIiwKICAgInR5cGUiOiAzLAogICAiYXBpIjogImh0dHBzOi8vcWlzdC53eWZjLnF6ei5pby9weS9EaWRhaGQucHkiLAogICAic2VhcmNoYWJsZSI6IDEsCiAgICJxdWlja1NlYXJjaCI6IDEsCiAgICJmaWx0ZXJhYmxlIjogMCwKICAgImNoYW5nZWFibGUiOiAxCiAgfSwKICB7CiAgICJrZXkiOiAiVFZC5LqR5pKtIiwKICAgIm5hbWUiOiAiVFZC5LqR5pKtIiwKICAgInR5cGUiOiAzLAogICAiYXBpIjogImh0dHBzOi8vcWlzdC53eWZjLnF6ei5pby9weS9UVkIlRTQlQkElOTElRTYlOTIlQUQucHkiLAogICAic2VhcmNoYWJsZSI6IDEsCiAgICJxdWlja1NlYXJjaCI6IDEsCiAgICJmaWx0ZXJhYmxlIjogMCwKICAgImNoYW5nZWFibGUiOiAxCiAgfSwKICB7CiAgICJrZXkiOiAianNkYiIsCiAgICJuYW1lIjogIumHkemZtSDigKIg5b2x6KeGIiwKICAgInR5cGUiOiAzLAogICAiYXBpIjogImh0dHBzOi8vcWlzdC53eWZjLnF6ei5pby9weS9qc2RiLnB5IiwKICAgInNlYXJjaGFibGUiOiAxLAogICAicXVpY2tTZWFyY2giOiAxLAogICAiZmlsdGVyYWJsZSI6IDEsCiAgICJjaGFuZ2VhYmxlIjogMQogIH0sCiAgewogICAia2V5IjogIk5jYXQiLAogICAibmFtZSI6ICLnvZHpo57njKsiLAogICAidHlwZSI6IDMsCiAgICJhcGkiOiAiaHR0cHM6Ly9xaXN0Lnd5ZmMucXp6LmlvL3B5L05jYXQucHkiLAogICAic2VhcmNoYWJsZSI6IDEsCiAgICJxdWlja1NlYXJjaCI6IDEsCiAgICJmaWx0ZXJhYmxlIjogMCwKICAgImNoYW5nZWFibGUiOiAxCiAgfSwKICB7CiAgICJrZXkiOiAi6YeP5a2QIiwKICAgIm5hbWUiOiAi5b2x6KeGIOKAoiDph4/lrZBb55u06L+eXSIsCiAgICJ0eXBlIjogMSwKICAgImFwaSI6ICJodHRwczovL2x6enlhcGkuY29tL2FwaS5waHAvcHJvdmlkZS92b2QvP2FjPWxpc3QiLAogICAic2VhcmNoYWJsZSI6IDEsCiAgICJjYXRlZ29yaWVzIjogWwogICAgIuWKqOS9nOeJhyIsCiAgICAi5Zac5Ymn54mHIiwKICAgICLniLHmg4XniYciLAogICAgIuenkeW5u+eJhyIsCiAgICAi5oGQ5oCW54mHIiwKICAgICLliafmg4XniYciLAogICAgIuaImOS6ieeJhyIsCiAgICAi5Zu95Lqn5YmnIiwKICAgICLpppnmuK/liaciLAogICAgIumfqeWbveWJpyIsCiAgICAi5qyn576O5YmnIiwKICAgICLorrDlvZXniYciLAogICAgIuWPsOa5vuWJpyIsCiAgICAi5pel5pys5YmnIiwKICAgICLmtbflpJbliaciLAogICAgIuazsOWbveWJpyIsCiAgICAi5aSn6ZmG57u86Im6IiwKICAgICLmuK/lj7Dnu7zoiboiLAogICAgIuaXpemfqee7vOiJuiIsCiAgICAi5qyn576O57u86Im6IiwKICAgICLlm73kuqfliqjmvKsiLAogICAgIuaXpemfqeWKqOa8qyIsCiAgICAi5qyn576O5Yqo5ryrIiwKICAgICLmuK/lj7DliqjmvKsiLAogICAgIua1t+WkluWKqOa8qyIKICAgXQogIH0sCiAgewogICAia2V5IjogIumdnuWHoSIsCiAgICJuYW1lIjogIuW9seinhiDigKIg6Z2e5YehW+ebtOi/nl0iLAogICAidHlwZSI6IDEsCiAgICJhcGkiOiAiaHR0cDovL2ZmenkudHYvYXBpLnBocC9wcm92aWRlL3ZvZC8iLAogICAic2VhcmNoYWJsZSI6IDEsCiAgICJjYXRlZ29yaWVzIjogWwogICAgIuWKqOS9nOeJhyIsCiAgICAi5Zac5Ymn54mHIiwKICAgICLniLHmg4XniYciLAogICAgIuenkeW5u+eJhyIsCiAgICAi5oGQ5oCW54mHIiwKICAgICLliafmg4XniYciLAogICAgIuaImOS6ieeJhyIsCiAgICAi5Zu95Lqn5YmnIiwKICAgICLpppnmuK/liaciLAogICAgIumfqeWbveWJpyIsCiAgICAi5qyn576O5YmnIiwKICAgICLorrDlvZXniYciLAogICAgIuWPsOa5vuWJpyIsCiAgICAi5pel5pys5YmnIiwKICAgICLmtbflpJbliaciLAogICAgIuazsOWbveWJpyIsCiAgICAi5aSn6ZmG57u86Im6IiwKICAgICLmuK/lj7Dnu7zoiboiLAogICAgIuaXpemfqee7vOiJuiIsCiAgICAi5qyn576O57u86Im6IiwKICAgICLlm73kuqfliqjmvKsiLAogICAgIuaXpemfqeWKqOa8qyIsCiAgICAi5qyn576O5Yqo5ryrIiwKICAgICLmuK/lj7DliqjmvKsiLAogICAgIua1t+WkluWKqOa8qyIKICAgXQogIH0sCiAgewogICAia2V5IjogInhreWtfNGtfcGFuIiwKICAgIm5hbWUiOiAi5b2x6KeGIOKAoiDmmJ/lhYk0S1vnm7Tov55dIiwKICAgInR5cGUiOiAxLAogICAiYXBpIjogImh0dHBzOi8veGt5a21vdmllLmNvbS9hcGkvbWFjY21zIiwKICAgInNlYXJjaGFibGUiOiAxLAogICAicXVpY2tTZWFyY2giOiAxLAogICAiZmlsdGVyYWJsZSI6IDEsCiAgICJjaGFuZ2VhYmxlIjogMSwKICAgImNhdGVnb3JpZXMiOiBbCiAgICAi55S15b2xIiwKICAgICLnlLXop4bliaciLAogICAgIuWKqOa8qyIsCiAgICAi57u86Im6IiwKICAgICLnuqrlvZXniYciCiAgIF0KICB9LAogIHsKICAgImtleSI6ICLlpKnmtq/ph4fpm4YiLAogICAibmFtZSI6ICLlvbHop4Yg4oCiIOWkqea2ryIsCiAgICJ0eXBlIjogMSwKICAgImFwaSI6ICJodHRwOi8vdHl5c3p5LmNvbS9hcGkucGhwL3Byb3ZpZGUvdm9kIiwKICAgInN0eWxlIjogewogICAgInR5cGUiOiAicmVjdCIsCiAgICAicmF0aW8iOiAxLjMzCiAgIH0sCiAgICJzZWFyY2hhYmxlIjogMSwKICAgInF1aWNrU2VhcmNoIjogMSwKICAgImZpbHRlcmFibGUiOiAxLAogICAiY2hhbmdlYWJsZSI6IDEsCiAgICJwbGF5ZXJUeXBlIjogMgogIH0sCiAgewogICAia2V5IjogIuaatOmiqCIsCiAgICJuYW1lIjogIuW9seinhiDigKIg5pq06aKoW+ebtOi/nl0iLAogICAidHlwZSI6IDEsCiAgICJhcGkiOiAiaHR0cHM6Ly9hcGliZnp5LmNvbS9hcGkucGhwL3Byb3ZpZGUvdm9kLyIsCiAgICJzZWFyY2hhYmxlIjogMSwKICAgImNoYW5nZWFibGUiOiAxCiAgfSwKICB7CiAgICJrZXkiOiAienVpZGF6eSIsCiAgICJuYW1lIjogIuW9seinhiDigKIg5pyA5aSnIiwKICAgInR5cGUiOiAxLAogICAiYXBpIjogImh0dHBzOi8vYXBpLnp1aWRhcGkuY29tL2FwaS5waHAvcHJvdmlkZS92b2QvIiwKICAgInNlYXJjaGFibGUiOiAxLAogICAicXVpY2tTZWFyY2giOiAxLAogICAiZmlsdGVyYWJsZSI6IDEsCiAgICJjaGFuZ2VhYmxlIjogMQogIH0sCiAgewogICAia2V5IjogIm1vZHUiLAogICAibmFtZSI6ICLlvbHop4Yg4oCiIOmtlOmDvSIsCiAgICJ0eXBlIjogMSwKICAgImFwaSI6ICJodHRwczovL2NhaWppLm1vZHVhcGkuY2MvYXBpLnBocC9wcm92aWRlL3ZvZC8iLAogICAic2VhcmNoYWJsZSI6IDEsCiAgICJxdWlja1NlYXJjaCI6IDEsCiAgICJmaWx0ZXJhYmxlIjogMSwKICAgImNoYW5nZWFibGUiOiAxCiAgfSwKICB7CiAgICJrZXkiOiAid3VqaW4iLAogICAibmFtZSI6ICLlvbHop4Yg4oCiIOaXoOWwvSIsCiAgICJ0eXBlIjogMSwKICAgImFwaSI6ICJodHRwczovL2FwaS53dWppbmFwaS5jb20vYXBpLnBocC9wcm92aWRlL3ZvZC8iLAogICAic2VhcmNoYWJsZSI6IDEsCiAgICJxdWlja1NlYXJjaCI6IDEsCiAgICJmaWx0ZXJhYmxlIjogMSwKICAgImNoYW5nZWFibGUiOiAxCiAgfSwKICB7CiAgICJrZXkiOiAi57Si5bC8IiwKICAgIm5hbWUiOiAi5b2x6KeGIOKAoiDntKLlsLxb55u06L+eXSIsCiAgICJ0eXBlIjogMCwKICAgImFwaSI6ICJodHRwczovL3N1b25penkuY29tL2FwaS5waHAvcHJvdmlkZS92b2QvYXQveG1sLyIsCiAgICJzZWFyY2hhYmxlIjogMSwKICAgImNhdGVnb3JpZXMiOiBbCiAgICAi5Yqo5L2c54mHIiwKICAgICLllpzliafniYciLAogICAgIueIseaDheeJhyIsCiAgICAi56eR5bm754mHIiwKICAgICLmgZDmgJbniYciLAogICAgIuWJp+aDheeJhyIsCiAgICAi5oiY5LqJ54mHIiwKICAgICLlm73kuqfliaciLAogICAgIuasp+e+juWJpyIsCiAgICAi5riv5YmnIiwKICAgICLlj7DliaciLAogICAgIumfqeWJpyIsCiAgICAi5pel5YmnIiwKICAgICLms7DliaciLAogICAgIue6quW9leeJhyIsCiAgICAi5rW35aSW5YmnIiwKICAgICLlpKfpmYbnu7zoiboiLAogICAgIua4r+WPsOe7vOiJuiIsCiAgICAi5pel6Z+p57u86Im6IiwKICAgICLmrKfnvo7nu7zoiboiLAogICAgIuWbveS6p+WKqOa8qyIsCiAgICAi5pel6Z+p5Yqo5ryrIiwKICAgICLmrKfnvo7liqjmvKsiLAogICAgIua4r+WPsOWKqOa8qyIsCiAgICAi5rW35aSW5Yqo5ryrIiwKICAgICLlvbHop4bop6Por7QiCiAgIF0KICB9LAogIHsKICAgImtleSI6ICLmnoHpgJ/otYTmupAiLAogICAibmFtZSI6ICLlvbHop4Yg4oCiIOaegemAn1vnm7Tov55dIiwKICAgInR5cGUiOiAxLAogICAiYXBpIjogImh0dHBzOi8vanN6eWFwaS5jb20vYXBpLnBocC9wcm92aWRlL3ZvZC8/YWM9bGlzdCIsCiAgICJzZWFyY2hhYmxlIjogMSwKICAgImNhdGVnb3JpZXMiOiBbCiAgICAi5qyn576O5YmnIiwKICAgICLpppnmuK/liaciLAogICAgIumfqeWJpyIsCiAgICAi5pel5YmnIiwKICAgICLpqazms7DliaciLAogICAgIuWKqOS9nOeJhyIsCiAgICAi54ix5oOF54mHIiwKICAgICLllpzliafniYciLAogICAgIuenkeW5u+eJhyIsCiAgICAi5oGQ5oCW54mHIiwKICAgICLliafmg4XniYciLAogICAgIuaImOS6ieeJhyIsCiAgICAi6K6w5b2V54mHIiwKICAgICLliqjmvKsiLAogICAgIuWGheWcsOWJpyIsCiAgICAi5Yqo55S754mHIiwKICAgICLkuK3lm73liqjmvKsiLAogICAgIuaXpeacrOWKqOa8qyIsCiAgICAiIOasp+e+juWKqOa8qyIsCiAgICAi57u86Im6IiwKICAgICLlj7Dmub7liaciLAogICAgIuS9k+iCsui1m+S6iyIsCiAgICAi5aSn6ZmG57u86Im6IiwKICAgICLml6Xpn6nnu7zoiboiLAogICAgIua4r+WPsOe7vOiJuiIsCiAgICAi5qyn576O57u86Im6IiwKICAgICLngb7pmr7niYciLAogICAgIuaCrOeWkeeJhyIsCiAgICAi54qv572q54mHIiwKICAgICLlpYflubvniYciLAogICAgIuefreWJpyIKICAgXSwKICAgImhlYWRlciI6IHsKICAgICJVc2VyLUFnZW50IjogIk1vemlsbGEvNS4wIChpUGhvbmU7IENQVSBpUGhvbmUgT1MgMTVfMiBsaWtlIE1hYyBPUyBYKSBBcHBsZVdlYktpdC82MDUuMS4xNSAoS0hUTUwsIGxpa2UgR2Vja28pIFZlcnNpb24vMTQuMCBNb2JpbGUvMTVFMTQ4IFNhZmFyaS82MDQuMSIKICAgfQogIH0sCiAgewogICAia2V5IjogImp1bGlhbmciLAogICAibmFtZSI6ICLlvbHop4Yg4oCiIOW3qOmHjyIsCiAgICJ0eXBlIjogMSwKICAgImFwaSI6ICJodHRwczovL2FwaS5qdWxpYW5nLmxpdmUvYXBpL3Byb3ZpZGUvdm9kLyIsCiAgICJzZWFyY2hhYmxlIjogMSwKICAgInF1aWNrU2VhcmNoIjogMSwKICAgImZpbHRlcmFibGUiOiAxLAogICAiY2hhbmdlYWJsZSI6IDEKICB9LAogIHsKICAgImtleSI6ICLnlLXlvbHlpKnloIIiLAogICAibmFtZSI6ICLlvbHop4Yg4oCiIOeUteW9seWkqeWggiIsCiAgICJ0eXBlIjogMSwKICAgImFwaSI6ICJodHRwczovL2FwaS5keXR0Y2ouY29tL2FwaS5waHAvcHJvdmlkZS92b2QiLAogICAic2VhcmNoYWJsZSI6IDEsCiAgICJxdWlja1NlYXJjaCI6IDEsCiAgICJmaWx0ZXJhYmxlIjogMSwKICAgImNoYW5nZWFibGUiOiAxLAogICAicGxheWVyVHlwZSI6IDIKICB9LAogIHsKICAgImtleSI6ICLnjqnlgbYiLAogICAibmFtZSI6ICLnjqnlgbYg4oCiIDRLIiwKICAgInR5cGUiOiAzLAogICAiYXBpIjogImNzcF9Xb2dnIiwKICAgInNlYXJjaGFibGUiOiAxLAogICAicXVpY2tTZWFyY2giOiAxLAogICAiZmlsdGVyYWJsZSI6IDEsCiAgICJjaGFuZ2VhYmxlIjogMSwKICAgImV4dCI6IHsKICAgICJzaXRlIjogWwogICAgICJodHRwczovL3d3dy53b2dnLmxpdmUiLAogICAgICJodHRwczovL3dvZ2dwYW4uODg4NDg0Lnh5eiIsCiAgICAgImh0dHBzOi8vd29nZy54eG9vby5jZiIsCiAgICAgImh0dHBzOi8vd29nZ3Bhbi54eG9vby5jZiIKICAgIF0KICAgfSwKICAgInRpbWVvdXQiOiA2MAogIH0sCiAgewogICAia2V5IjogIuW/q+aYoCIsCiAgICJuYW1lIjogIuW/q+aYoCDigKIgNEsiLAogICAidHlwZSI6IDMsCiAgICJhcGkiOiAiY3NwX1BhbldlYlNoYXJlIiwKICAgInNlYXJjaGFibGUiOiAxLAogICAicXVpY2tTZWFyY2giOiAxLAogICAiZmlsdGVyYWJsZSI6IDEsCiAgICJjaGFuZ2VhYmxlIjogMSwKICAgImV4dCI6IHsKICAgICJzaXRlIjogWwogICAgICJodHRwOi8veHNheWFuZy5mdW4iLAogICAgICJodHRwOi8vMzguNzYuMTk3LjE3MjoxMjUyMSIKICAgIF0KICAgfSwKICAgInRpbWVvdXQiOiA2MAogIH0sCiAgewogICAia2V5IjogIue6ouaenOefreWJpyIsCiAgICJuYW1lIjogIue6ouaenCDigKIg55+t5YmnIiwKICAgInR5cGUiOiAzLAogICAiYXBpIjogImh0dHBzOi8vcWlzdC53eWZjLnF6ei5pby9weS8lRTclQkElQTIlRTYlOUUlOUMlRTclOUYlQUQlRTUlODklQTcucHkiLAogICAiZ2VucmUiOiAic2hvcnRkcmFtYSIKICB9LAogIHsKICAgImtleSI6ICLkuIPnjKvnn63liaciLAogICAibmFtZSI6ICLkuIPnjKsg4oCiIOefreWJpyIsCiAgICJ0eXBlIjogMywKICAgImFwaSI6ICJjc3BfU2hvcnRRaW1hbyIsCiAgICJnZW5yZSI6ICJzaG9ydGRyYW1hIgogIH0sCiAgewogICAia2V5IjogIumYv+mHjOS6keebmCIsCiAgICJuYW1lIjogIumYv+mHjCDigKIg5LqR55uYIiwKICAgInR5cGUiOiAzLAogICAiYXBpIjogImNzcF9QYW5BbGkiLAogICAic2VhcmNoYWJsZSI6IDAsCiAgICJmaWx0ZXJhYmxlIjogMCwKICAgImNoYW5nZWFibGUiOiAwLAogICAic3R5bGUiOiB7CiAgICAidHlwZSI6ICJsaXN0IiwKICAgICJyYXRpbyI6IDEuNDMzCiAgIH0KICB9LAogIHsKICAgImtleSI6ICLlpLjlhYvnvZHnm5giLAogICAibmFtZSI6ICLlpLjlhYsg4oCiIOe9keebmCIsCiAgICJ0eXBlIjogMywKICAgImFwaSI6ICJjc3BfUGFuUXVhcmsiLAogICAic2VhcmNoYWJsZSI6IDAsCiAgICJmaWx0ZXJhYmxlIjogMCwKICAgImNoYW5nZWFibGUiOiAwLAogICAic3R5bGUiOiB7CiAgICAidHlwZSI6ICJsaXN0IiwKICAgICJyYXRpbyI6IDEuNDMzCiAgIH0KICB9LAogIHsKICAgImtleSI6ICLnm5jmkJwiLAogICAibmFtZSI6ICLnm5jmkJwg4oCiIOaQnOe0oiIsCiAgICJ0eXBlIjogMywKICAgImFwaSI6ICJjc3BfUGFuU291IiwKICAgInNlYXJjaGFibGUiOiAxLAogICAicXVpY2tTZWFyY2giOiAwLAogICAiZmlsdGVyYWJsZSI6IDAsCiAgICJ0aW1lb3V0IjogNjAKICB9LAogIHsKICAgImtleSI6ICLop4Xnm5giLAogICAibmFtZSI6ICLop4Xnm5gg4oCiIOaQnOe0oiIsCiAgICJ0eXBlIjogMywKICAgImFwaSI6ICJjc3BfTWlQYW4iLAogICAic2VhcmNoYWJsZSI6IDEsCiAgICJxdWlja1NlYXJjaCI6IDAsCiAgICJmaWx0ZXJhYmxlIjogMCwKICAgInRpbWVvdXQiOiA2MAogIH0sCiAgewogICAia2V5IjogIjg455yL55CDIiwKICAgIm5hbWUiOiAiODgg4oCiIOeci+eQgyIsCiAgICJ0eXBlIjogMywKICAgImFwaSI6ICJjc3BfU3BvcnRzODgiLAogICAic2VhcmNoYWJsZSI6IDAsCiAgICJxdWlja1NlYXJjaCI6IDAsCiAgICJjaGFuZ2VhYmxlIjogMCwKICAgInN0eWxlIjogewogICAgInR5cGUiOiAibGlzdCIKICAgfQogIH0sCiAgewogICAia2V5IjogIumjnueQg+S9k+iCsiIsCiAgICJuYW1lIjogIumjnueQgyDigKIg5L2T6IKyIiwKICAgInR5cGUiOiAzLAogICAiYXBpIjogImNzcF9TcG9ydHNGZWlxaXUiLAogICAic2VhcmNoYWJsZSI6IDAsCiAgICJxdWlja1NlYXJjaCI6IDAsCiAgICJjaGFuZ2VhYmxlIjogMCwKICAgInN0eWxlIjogewogICAgInR5cGUiOiAibGlzdCIKICAgfQogIH0sCiAgewogICAia2V5IjogImRycHlfanNf6IW+5LqR6am+6Zu+IiwKICAgIm5hbWUiOiAi5a6Y5rqQIOKAoiDohb7orq8iLAogICAidHlwZSI6IDMsCiAgICJhcGkiOiAiaHR0cHM6Ly9xaXN0Lnd5ZmMucXp6LmlvL2pzLyVFOCU4NSVCRSVFNCVCQSU5MSVFOSVBOSVCRSVFOSU5QiVCRS5qcyIKICB9LAogIHsKICAgImtleSI6ICJkcnB5X2pzX+Wlh+ePjeW8guWFvSIsCiAgICJuYW1lIjogIuWumOa6kCDigKIg54ix5aWH6Im6IiwKICAgInR5cGUiOiAzLAogICAiYXBpIjogImh0dHBzOi8vcWlzdC53eWZjLnF6ei5pby9qcy8lRTUlQTUlODclRTclOEYlOEQlRTUlQkMlODIlRTUlODUlQkQuanMiCiAgfSwKICB7CiAgICJrZXkiOiAiZHJweV9qc1/kvJjphbciLAogICAibmFtZSI6ICLlrpjmupAg4oCiIOS8mOmFtyIsCiAgICJ0eXBlIjogMywKICAgImFwaSI6ICJodHRwczovL3Fpc3Qud3lmYy5xenouaW8vanMvJUU0JUJDJTk4JUU5JTg1JUI3LmpzIgogIH0sCiAgewogICAia2V5IjogImRycHlfanNf55m+5b+Z5peg5p6cIiwKICAgIm5hbWUiOiAi5a6Y5rqQIOKAoiDoipLmnpwiLAogICAidHlwZSI6IDMsCiAgICJhcGkiOiAiaHR0cHM6Ly9xaXN0Lnd5ZmMucXp6LmlvL2pzLyVFNyU5OSVCRSVFNSVCRiU5OSVFNiU5NyVBMCVFNiU5RSU5Qy5qcyIKICB9LAogIHsKICAgImtleSI6ICJkcnB5X2pzXzM2MOW9seinhiIsCiAgICJuYW1lIjogIuWumOa6kCDigKIgMzYwIiwKICAgInR5cGUiOiAzLAogICAiYXBpIjogImh0dHBzOi8vcWlzdC53eWZjLnF6ei5pby9qcy8zNjAlRTUlQkQlQjElRTglQTclODYuanMiCiAgfQogXSwKICJwYXJzZXMiOiBbCiAgewogICAibmFtZSI6ICLnm5jlj6QiLAogICAidHlwZSI6IDAsCiAgICJ1cmwiOiAiaHR0cHM6Ly93d3cucGxheW0zdTguY24vamlleGkucGhwP3VybD0iCiAgfSwKICB7CiAgICJuYW1lIjogIjgwOTBnIiwKICAgInR5cGUiOiAwLAogICAidXJsIjogImh0dHBzOi8vd3d3LjgwOTBnLmNuLz91cmw9IgogIH0sCiAgewogICAibmFtZSI6ICJDSyIsCiAgICJ0eXBlIjogMCwKICAgInVybCI6ICJodHRwczovL3d3dy5ja3BsYXllci52aXAvamlleGkvP3VybD0iCiAgfSwKICB7CiAgICJuYW1lIjogIm0zdTgiLAogICAidHlwZSI6IDAsCiAgICJ1cmwiOiAiaHR0cHM6Ly9qeC5tM3U4LnR2L2ppZXhpLz91cmw9IgogIH0sCiAgewogICAibmFtZSI6ICLkupHop6MiLAogICAidHlwZSI6IDAsCiAgICJ1cmwiOiAiaHR0cHM6Ly95cGFyc2UuaWs5LmNjL2luZGV4LnBocD91cmw9IgogIH0sCiAgewogICAibmFtZSI6ICLmt5jniYciLAogICAidHlwZSI6IDAsCiAgICJ1cmwiOiAiaHR0cHM6Ly9qeC55cGFyc2UuY29tL2luZGV4LnBocD91cmw9IgogIH0sCiAgewogICAibmFtZSI6ICLkupHop6PmnpAiLAogICAidHlwZSI6IDAsCiAgICJ1cmwiOiAiaHR0cHM6Ly95cGFyc2Uuam4xLmNjL2luZGV4LnBocD91cmw9IgogIH0sCiAgewogICAibmFtZSI6ICJKc29u6IGa5ZCIIiwKICAgInR5cGUiOiAzLAogICAidXJsIjogIkRlbW8iCiAgfQogXSwKICJmbGFncyI6IFsKICAieW91a3UiLAogICLkvJjphbciLAogICLkvJgg6YW3IiwKICAi5LyY6YW36KeG6aKRIiwKICAicXEiLAogICLohb7orq8iLAogICLohb4g6K6vIiwKICAi6IW+6K6v6KeG6aKRIiwKICAiaXFpeWkiLAogICJxaXlpIiwKICAi5aWH6Im6IiwKICAi54ix5aWH6Im6IiwKICAi54ixIOWlhyDoiboiLAogICJtMTkwNSIsCiAgInhpZ3VhIiwKICAibGV0diIsCiAgImxlc2hpIiwKICAi5LmQ6KeGIiwKICAi5LmQIOinhiIsCiAgInNvaHUiLAogICLmkJzni5AiLAogICLmkJwg54uQIiwKICAi5pCc54uQ6KeG6aKRIiwKICAidHVkb3UiLAogICJtZ3R2IiwKICAi6IqS5p6cIiwKICAiaW1nbyIsCiAgIuiKkuaenFRWIiwKICAi6IqSIOaenCBUIFYiLAogICJiaWxpYmlsaSIsCiAgIuWTlCDlk6kiLAogICLlk5Qg5ZOpIOWTlCDlk6kiLAogICJTUEEiLAogICJZdU1pLXZpcCIsCiAgInBwdHYiLAogICJQUFRWIiwKICAibHRuYiIsCiAgInJ4IiwKICAiU0xZUzRrIiwKICAidHVjaGVuZyIsCiAgIkJZR0EiLAogICJsdWFuemkiLAogICJkeHp5IiwKICAiUUVZU1MiLAogICJhbGl5dW4iLAogICJBbGlTIiwKICAiMTIyIiwKICAiY2h1YW5neWluZyIsCiAgIkNMNEsiLAogICJ4Znl1biIsCiAgInd1ZHV6eSIsCiAgIndhc3UiLAogICJyZW5yZW5taSIsCiAgInBwYXl1biIsCiAgImhhaXdhaWthbiIsCiAgImNvb2wiLAogICJkYm0zdTgiLAogICJ4bW0iLAogICJmdW5zaGlvbiIsCiAgInJ1eWkxMDgwIiwKICAicnV5aWIxMDgwIgogXSwKICJkb2giOiBbCiAgewogICAibmFtZSI6ICJHb29nbGUiLAogICAidXJsIjogImh0dHBzOi8vZG5zLmdvb2dsZS9kbnMtcXVlcnkiLAogICAiaXBzIjogWwogICAgIjguOC40LjQiLAogICAgIjguOC44LjgiCiAgIF0KICB9LAogIHsKICAgIm5hbWUiOiAiQ2xvdWRmbGFyZSIsCiAgICJ1cmwiOiAiaHR0cHM6Ly9jbG91ZGZsYXJlLWRucy5jb20vZG5zLXF1ZXJ5IiwKICAgImlwcyI6IFsKICAgICIxLjEuMS4xIiwKICAgICIxLjAuMC4xIiwKICAgICIyNjA2OjQ3MDA6NDcwMDo6MTExMSIsCiAgICAiMjYwNjo0NzAwOjQ3MDA6OjEwMDEiCiAgIF0KICB9LAogIHsKICAgIm5hbWUiOiAiQWRHdWFyZCIsCiAgICJ1cmwiOiAiaHR0cHM6Ly9kbnMuYWRndWFyZC5jb20vZG5zLXF1ZXJ5IiwKICAgImlwcyI6IFsKICAgICI5NC4xNDAuMTQuMTQwIiwKICAgICI5NC4xNDAuMTQuMTQxIgogICBdCiAgfSwKICB7CiAgICJuYW1lIjogIkROU1dhdGNoIiwKICAgInVybCI6ICJodHRwczovL3Jlc29sdmVyMi5kbnMud2F0Y2gvZG5zLXF1ZXJ5IiwKICAgImlwcyI6IFsKICAgICI4NC4yMDAuNjkuODAiLAogICAgIjg0LjIwMC43MC40MCIKICAgXQogIH0sCiAgewogICAibmFtZSI6ICJRdWFkOSIsCiAgICJ1cmwiOiAiaHR0cHM6Ly9kbnMucXVhZDkubmV0L2Rucy1xdWVyeSIsCiAgICJpcHMiOiBbCiAgICAiOS45LjkuOSIsCiAgICAiMTQ5LjExMi4xMTIuMTEyIgogICBdCiAgfQogXSwKICJydWxlcyI6IFsKICB7CiAgICJuYW1lIjogInByb3h5IiwKICAgImhvc3RzIjogWwogICAgIm15cGlrcGFrLmNvbSIsCiAgICAiLip3b3JrZXJzLmRldiIsCiAgICAid3d3LmNpbGl4aW9uZy5jb20iLAogICAgIioudDR0di5oei5jeiIsCiAgICAia3ViYTIyMi5jb20iLAogICAgIm1wNHVzLmNvbSIsCiAgICAiZHlkaGh5LmNvbSIsCiAgICAibWFnaWNhbHNlYXJjaC50b3AiLAogICAgImFwaTEyMy5hZHlzLmFwcCIsCiAgICAicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsCiAgICAiZ29vZ2xldmlkZW8uY29tIiwKICAgICJjZG4udjgydTFsLmNvbSIsCiAgICAiY2RuLml6OHFrZy5jb20iLAogICAgImNkbi5raW42YzEuY29tIiwKICAgICJjLmJpZ2dnZ2cuY29tIiwKICAgICJjLm9sZGRkZGQuY29tIiwKICAgICJoYWl3YWlrYW4uY29tIiwKICAgICJ3d3cuaGlzdGFyLnR2IiwKICAgICJ5b3V0dWJlLmNvbSIsCiAgICAidWhpYm8uY29tIiwKICAgICIuKmJva3UuKiIsCiAgICAiLipuaXZvZC4qIiwKICAgICIuKnVsaXZldHYuKiIKICAgXQogIH0sCiAgewogICAibmFtZSI6ICLno4Hlipvlu6PlkYoiLAogICAiaG9zdHMiOiBbCiAgICAibWFnbmV0IgogICBdLAogICAicmVnZXgiOiBbCiAgICAi5pu05aSaIiwKICAgICLnpL7ljYAiLAogICAgInh1dSIsCiAgICAi5pyA5pawIiwKICAgICLmnIDmlrAiLAogICAgIuebtOaSrSIsCiAgICAi5pu05pawIiwKICAgICLnpL7ljLoiLAogICAgIuaciei2oyIsCiAgICAi5pyJ6LajIiwKICAgICLoi7HnmofkvZPogrIiLAogICAgIuWFqOS4reaWh0FW5Zyo57q/IiwKICAgICLmvrPpl6jnmoflhqDotYzlnLoiLAogICAgIuWTpeWTpeW/q+adpSIsCiAgICAi576O5aWz6I235a6YIiwKICAgICLoo7jogYoiLAogICAgIuaWsOeJh+mmluWPkSIsCiAgICAiVVVFMjkiCiAgIF0KICB9LAogIHsKICAgIm5hbWUiOiAi5rW35aSW55yLIiwKICAgImhvc3RzIjogWwogICAgImhhaXdhaWthbiIKICAgXSwKICAgInJlZ2V4IjogWwogICAgIjguMTYiLAogICAgIjguMTc0OCIsCiAgICAiMTAuMDA5OSIsCiAgICAiMTAuMzMzMyIsCiAgICAiMTAuODUiLAogICAgIjEyLjMzIiwKICAgICIxNi4wNTk5IgogICBdCiAgfSwKICB7CiAgICJuYW1lIjogIue0ouWwvCIsCiAgICJob3N0cyI6IFsKICAgICJzdW9uaXp5IgogICBdLAogICAicmVnZXgiOiBbCiAgICAiMTUuMTY2NiIsCiAgICAiMTUuMjY2NiIKICAgXQogIH0sCiAgewogICAibmFtZSI6ICLmmJ/mmJ8iLAogICAiaG9zdHMiOiBbCiAgICAiYXdzLnVsaXZldHYubmV0IgogICBdLAogICAicmVnZXgiOiBbCiAgICAiI0VYVC1YLURJU0NPTlRJTlVJVFlcXHIqXFxuKiNFWFRJTkY6OCxbXFxzXFxTXSo/I0VYVC1YLURJU0NPTlRJTlVJVFkiCiAgIF0KICB9LAogIHsKICAgIm5hbWUiOiAi6YeP5a2Q5bm/5ZGKIiwKICAgImhvc3RzIjogWwogICAgInZpcC5seioiLAogICAgImhkLmx6KiIsCiAgICAiLmNkbmx6IiwKICAgICIuY2RubHoqIiwKICAgICJsemNkbioiLAogICAgInYubHpjZG4qIgogICBdLAogICAicmVnZXgiOiBbCiAgICAiI0VYVElORi4qP1xccytbYS16MC05XXsxOCx9XFwudHMiLAogICAgIlthLXowLTldezE4LH1cXC50c1xccysiLAogICAgIiNFWFQtWC1ESVNDT05USU5VSVRZXFxyKlxcbiojRVhUSU5GLio/XFxzK1thLXowLTldezE4LH1cXC50c1tcXHNcXFNdKj8jRVhULVgtRElTQ09OVElOVUlUWSIKICAgXQogIH0sCiAgewogICAibmFtZSI6ICLpnZ7lh6Hlub/lkYoiLAogICAiaG9zdHMiOiBbCiAgICAidmlwLmZmenkiLAogICAgImhkLmZmenkiLAogICAgIi5mZnp5KiIsCiAgICAic3VwZXIuZmZ6eSIsCiAgICAic3VwZXIuZmZ6eSoiLAogICAgInN2aXBzdmlwLmZmenkiLAogICAgIiouZmZ6eSoiCiAgIF0sCiAgICJyZWdleCI6IFsKICAgICIjRVhULVgtRElTQ09OVElOVUlUWSg/OlxuLio/KXs4fVxuI0VYVC1YLURJU0NPTlRJTlVJVFkiLAogICAgIiNFWFQtWC1ESVNDT05USU5VSVRZKD86XG4oPyEjRVhULVgtRElTQ09OVElOVUlUWSkuKil7MTB9XG4jRVhULVgtRElTQ09OVElOVUlUWSIKICAgXQogIH0sCiAgewogICAibmFtZSI6ICJxaWh1YmYiLAogICAiaG9zdHMiOiBbCiAgICAicWlodWJmIgogICBdLAogICAicmVnZXgiOiBbCiAgICAiI0VYVC1YLURJU0NPTlRJTlVJVFlcXHIqXFxuKiNFWFQtWC1LRVk6TUVUSE9EPU5PTkVcXHIqXFxuKiNFWFRJTkY6MixbXFxzXFxTXSo/I0VYVC1YLURJU0NPTlRJTlVJVFlcXHIqXFxuKiNFWFQtWC1LRVk6TUVUSE9EPUFFUy0xMjgiLAogICAgIiNFWFQtWC1ESVNDT05USU5VSVRZXFxyKlxcbiojRVhULVgtS0VZOk1FVEhPRD1OT05FXFxyKlxcbiojRVhUSU5GOjIsW1xcc1xcU10qPyNFWFQtWC1ESVNDT05USU5VSVRZIgogICBdCiAgfSwKICB7CiAgICJuYW1lIjogIuW/q+eci+W5v+WRiiIsCiAgICJob3N0cyI6IFsKICAgICJrdWFpa2FuIgogICBdLAogICAicmVnZXgiOiBbCiAgICAiI0VYVC1YLURJU0NPTlRJTlVJVFlcXHIqXFxuKiNFWFQtWC1LRVk6TUVUSE9EPU5PTkVcXHIqXFxuKiNFWFRJTkY6Lio/LFtcXHNcXFNdKj8jRVhULVgtRElTQ09OVElOVUlUWSIKICAgXQogIH0sCiAgewogICAibmFtZSI6ICJV6YW36LWE5rqQ5bm/5ZGKIiwKICAgImhvc3RzIjogWwogICAgInVrenkiCiAgIF0sCiAgICJyZWdleCI6IFsKICAgICIjRVhULVgtRElTQ09OVElOVUlUWVxccipcXG4qI0VYVC1YLUtFWTpNRVRIT0Q9Tk9ORVxccipcXG4qI0VYVElORjouKj8sW1xcc1xcU10qPyNFWFQtWC1ESVNDT05USU5VSVRZIgogICBdCiAgfSwKICB7CiAgICJuYW1lIjogImlrdW7otYTmupAiLAogICAiaG9zdHMiOiBbCiAgICAiYmZpa3VuY2RuIgogICBdLAogICAicmVnZXgiOiBbCiAgICAiI0VYVC1YLURJU0NPTlRJTlVJVFlcXHIqXFxuKiNFWFQtWC1LRVk6TUVUSE9EPU5PTkVcXHIqXFxuKiNFWFRJTkY6Lio/LFtcXHNcXFNdKj8jRVhULVgtRElTQ09OVElOVUlUWSIKICAgXQogIH0sCiAgewogICAibmFtZSI6ICLljafpvpnlvbHop4botYTmupAiLAogICAiaG9zdHMiOiBbCiAgICAiY2RuLndsKiIKICAgXSwKICAgInJlZ2V4IjogWwogICAgIiNFWFQtWC1ESVNDT05USU5VSVRZXFxyKlxcbiojRVhUSU5GOi4qPyxbXFxzXFxTXSo/I0VYVC1YLURJU0NPTlRJTlVJVFkiCiAgIF0KICB9LAogIHsKICAgIm5hbWUiOiAi5pq06aOO5bm/5ZGKIiwKICAgImhvc3RzIjogWwogICAgImJmenkiLAogICAgImJmYmZ2aXAiLAogICAgImJmZW5nYmYiLAogICAgImJhb2ZlbmciLAogICAgImZlbmdiYW8iCiAgIF0sCiAgICJyZWdleCI6IFsKICAgICIjRVhUSU5GLio/XFxzKy4qP2FkanVtcC4qP1xcLnRzXFxzKyIKICAgXQogIH0sCiAgewogICAibmFtZSI6ICLngavlsbHll4XmjqIiLAogICAiaG9zdHMiOiBbCiAgICAiaHVvc2hhbi5jb20iCiAgIF0sCiAgICJyZWdleCI6IFsKICAgICJpdGVtX2lkPSIKICAgXQogIH0sCiAgewogICAibmFtZSI6ICLmipbpn7Pll4XmjqIiLAogICAiaG9zdHMiOiBbCiAgICAiZG91eWluLmNvbSIKICAgXSwKICAgInJlZ2V4IjogWwogICAgImlzX3BsYXlfdXJsPSIKICAgXQogIH0sCiAgewogICAibmFtZSI6ICLovrLmsJHll4XmjqIiLAogICAiaG9zdHMiOiBbCiAgICAidG91dGlhb3ZvZC5jb20iCiAgIF0sCiAgICJyZWdleCI6IFsKICAgICJ2aWRlby90b3MvY24iCiAgIF0KICB9LAogIHsKICAgIm5hbWUiOiAi5LiD5paw5ZeF5o6iIiwKICAgImhvc3RzIjogWwogICAgImFwaS41Mnd5Yi5jb20iCiAgIF0sCiAgICJyZWdleCI6IFsKICAgICJtM3U4P3B0PW0zdTgiCiAgIF0KICB9LAogIHsKICAgIm5hbWUiOiAi5aSc5biC6bue5pOKIiwKICAgImhvc3RzIjogWwogICAgInllc2xpdmV0di5jb20iCiAgIF0sCiAgICJzY3JpcHQiOiBbCiAgICAiZG9jdW1lbnQuZ2V0RWxlbWVudHNCeUNsYXNzTmFtZSgndmpzLWJpZy1wbGF5LWJ1dHRvbicpWzBdLmNsaWNrKCkiCiAgIF0KICB9LAogIHsKICAgIm5hbWUiOiAi5q+b6ami6bue5pOKIiwKICAgImhvc3RzIjogWwogICAgInd3dy5tYW9sdnlzLmNvbSIKICAgXSwKICAgInNjcmlwdCI6IFsKICAgICJkb2N1bWVudC5nZXRFbGVtZW50c0J5Q2xhc3NOYW1lKCdzd2FsLWJ1dHRvbnN3YWwtYnV0dG9uLS1jb25maXJtJylbMF0uY2xpY2soKSIKICAgXQogIH0KIF0sCiAiYWRzIjogWwogICJtaW1nLjBjMXEwbC5jbiIsCiAgInd3dy5nb29nbGV0YWdtYW5hZ2VyLmNvbSIsCiAgInd3dy5nb29nbGUtYW5hbHl0aWNzLmNvbSIsCiAgIm1jLnVzaWhuYmNxLmNuIiwKICAibWcuZzFtbTNkLmNuIiwKICAibXNjcy5zdmFldXpoLmNuIiwKICAiY256ei5oaHR0bS50b3AiLAogICJ0cC52aW51eGhvbWUuY29tIiwKICAiY256ei5tbXN0YXQuY29tIiwKICAid3d3LmJhaWh1aWxscS5jb20iLAogICJzMjMuY256ei5jb20iLAogICJ6My5jbnp6LmNvbSIsCiAgImMuY256ei5jb20iLAogICJzdGoudjF2by50b3AiLAogICJ6MTIuY256ei5jb20iLAogICJpbWcubW9zZmxvd2VyLmNuIiwKICAidGlwcy5nYW1ldnZpcC5jb20iLAogICJlaHdlLnloZHRucy5jb20iLAogICJ4ZG4uY3FxYzMuY29tIiwKICAid3d3LmppeHVua3l5LmNuIiwKICAic3AuY2hlbWFjaWQuY24iLAogICJobS5iYWlkdS5jb20iLAogICJzOS5jbnp6LmNvbSIsCiAgIno2LmNuenouY29tIiwKICAidW0uY2F2dWMuY29tIiwKICAibWF2Lm1hdnV6LmNvbSIsCiAgIndvZndrLmFvaWRmMy5jb20iLAogICJ6NS5jbnp6LmNvbSIsCiAgInhjLmh1YmVpamllc2hpa2ouY24iLAogICJ0ai50aWFud2VuaHUuY29tIiwKICAieGcuZ2FyczU3LmNuIiwKICAiay5qaW54aXV6aGlsdi5jb20iLAogICJjZG4uYm9vdGNzcy5jb20iLAogICJwcGwueHVuemh1bzEyMy5jb20iLAogICJ4b21rLmppYW5nanVubWgudG9wIiwKICAiaW1nLnh1bnpodW8xMjMuY29tIiwKICAiejEuY256ei5jb20iLAogICJzMTMuY256ei5jb20iLAogICJ4Zy5odWF0YWlzYW5nYW8uY24iLAogICJ6Ny5jbnp6LmNvbSIsCiAgInhnLmh1YXRhaXNhbmdhby5jbiIsCiAgInoyLmNuenouY29tIiwKICAiczk2LmNuenouY29tIiwKICAicTExLmNuenouY29tIiwKICAidGh5LmRhY2Vkc2ZhLmNuIiwKICAieGcud2hzYnB3LmNuIiwKICAiczE5LmNuenouY29tIiwKICAiejguY256ei5jb20iLAogICJzNC5jbnp6LmNvbSIsCiAgImY1dy5hczEyZGYudG9wIiwKICAiYWUwMS5hbGljZG4uY29tIiwKICAid3d3LjkyNDI0LmNuIiwKICAiay53dWRlamlhLmNvbSIsCiAgInZpdm92aXAubW1zenhjLnRvcCIsCiAgInFpdS54aXhpcWl1LmNvbSIsCiAgImNkbmpzLmhuZmVueHVuLmNvbSIsCiAgImNtcy5xZHdnaHQuY29tIiwKICAiaXFpeWkuaGJ1aW9vLmNvbSIsCiAgInZpcC5mZnp5YWQuY29tIiwKICAid2FuLjUxaW1nMS5jb20iLAogICJodHRwczovL2xmMS1jZG4tdG9zLmJ5dGVnb29meS5jb20vb2JqL3Rvcy1jbi1pLWR5LzQ1NWNjZjllOGFlNzQ0Mzc4MTE4ZTRiZDI4OTI4OGRkIiwKICAibWltZy4wYzFxMGwuY24iLAogICJ3d3cuZ29vZ2xldGFnbWFuYWdlci5jb20iLAogICJ3d3cuZ29vZ2xlLWFuYWx5dGljcy5jb20iLAogICJtYy51c2lobmJjcS5jbiIsCiAgIm1nLmcxbW0zZC5jbiIsCiAgIm1zY3Muc3ZhZXV6aC5jbiIsCiAgImNuenouaGh0dG0udG9wIiwKICAidHAudmludXhob21lLmNvbSIsCiAgImNuenoubW1zdGF0LmNvbSIsCiAgInd3dy5iYWlodWlsbHEuY29tIiwKICAiczIzLmNuenouY29tIiwKICAiejMuY256ei5jb20iLAogICJjLmNuenouY29tIiwKICAic3RqLnYxdm8udG9wIiwKICAiejEyLmNuenouY29tIiwKICAiaW1nLm1vc2Zsb3dlci5jbiIsCiAgInRpcHMuZ2FtZXZ2aXAuY29tIiwKICAiZWh3ZS55aGR0bnMuY29tIiwKICAieGRuLmNxcWMzLmNvbSIsCiAgInd3dy5qaXh1bmt5eS5jbiIsCiAgInNwLmNoZW1hY2lkLmNuIiwKICAiaG0uYmFpZHUuY29tIiwKICAiczkuY256ei5jb20iLAogICJ6Ni5jbnp6LmNvbSIsCiAgInVtLmNhdnVjLmNvbSIsCiAgIm1hdi5tYXZ1ei5jb20iLAogICJ3b2Z3ay5hb2lkZjMuY29tIiwKICAiejUuY256ei5jb20iLAogICJ4Yy5odWJlaWppZXNoaWtqLmNuIiwKICAidGoudGlhbndlbmh1LmNvbSIsCiAgInhnLmdhcnM1Ny5jbiIsCiAgImsuamlueGl1emhpbHYuY29tIiwKICAiY2RuLmJvb3Rjc3MuY29tIiwKICAicHBsLnh1bnpodW8xMjMuY29tIiwKICAieG9tay5qaWFuZ2p1bm1oLnRvcCIsCiAgImltZy54dW56aHVvMTIzLmNvbSIsCiAgInoxLmNuenouY29tIiwKICAiczEzLmNuenouY29tIiwKICAieGcuaHVhdGFpc2FuZ2FvLmNuIiwKICAiejcuY256ei5jb20iLAogICJ4Zy5odWF0YWlzYW5nYW8uY24iLAogICJ6Mi5jbnp6LmNvbSIsCiAgInM5Ni5jbnp6LmNvbSIsCiAgInExMS5jbnp6LmNvbSIsCiAgInRoeS5kYWNlZHNmYS5jbiIsCiAgInhnLndoc2Jwdy5jbiIsCiAgInMxOS5jbnp6LmNvbSIsCiAgIno4LmNuenouY29tIiwKICAiczQuY256ei5jb20iLAogICJmNXcuYXMxMmRmLnRvcCIsCiAgImFlMDEuYWxpY2RuLmNvbSIsCiAgInd3dy45MjQyNC5jbiIsCiAgImsud3VkZWppYS5jb20iLAogICJ2aXZvdmlwLm1tc3p4Yy50b3AiLAogICJxaXUueGl4aXFpdS5jb20iLAogICJjZG5qcy5obmZlbnh1bi5jb20iLAogICJjbXMucWR3Z2h0LmNvbSIKIF0sCiAiZGFubWFrdSI6ICJodHRwOi8vMTI3LjAuMC4xOjk5NzgvcHJveHk/ZG89ZGFubWFrdSZuYW1lPXtuYW1lfSZlcGlzb2RlPXtlcGlzb2RlfSIKfQ==
+{
+ "spider": "https://qist.wyfc.qzz.io/jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c",
+ "wallpaper": "https://wallpaper-1tg.pages.dev/",
+ "sites": [
+  {
+   "key": "drpy_js_豆瓣",
+   "name": "搜索 • 豆瓣",
+   "type": 3,
+   "api": "https://qist.wyfc.qzz.io/js/%E8%B1%86%E7%93%A3.js",
+   "searchable": 1,
+   "quickSearch": 0,
+   "changeable": 0
+  },
+  {
+   "key": "配置中心",
+   "name": "配置 • 中心",
+   "type": 3,
+   "api": "csp_Config",
+   "searchable": 0,
+   "changeable": 0,
+   "indexs": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "cupfox_in",
+   "name": "茶杯狐 • cupfox.in",
+   "type": 3,
+   "api": "https://qist.wyfc.qzz.io/js/%E8%8C%B6%E6%9D%AF%E7%8B%90.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "changeable": 1,
+   "header": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0"
+   }
+  },
+  {
+   "key": "厂长影视",
+   "name": "厂长 • 影视",
+   "type": 3,
+   "api": "https://qist.wyfc.qzz.io/js/%E5%8E%82%E9%95%BF%E8%B5%84%E6%BA%90.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "changeable": 1
+  },
+  {
+   "key": "华数",
+   "name": "华数 • 影视",
+   "type": 3,
+   "api": "https://qist.wyfc.qzz.io/py/%E5%8D%8E%E6%95%B0.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "Didahd",
+   "name": "嘀嗒影视",
+   "type": 3,
+   "api": "https://qist.wyfc.qzz.io/py/Didahd.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "changeable": 1
+  },
+  {
+   "key": "TVB云播",
+   "name": "TVB云播",
+   "type": 3,
+   "api": "https://qist.wyfc.qzz.io/py/TVB%E4%BA%91%E6%92%AD.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "changeable": 1
+  },
+  {
+   "key": "jsdb",
+   "name": "金陵 • 影视",
+   "type": 3,
+   "api": "https://qist.wyfc.qzz.io/py/jsdb.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "Ncat",
+   "name": "网飞猫",
+   "type": 3,
+   "api": "https://qist.wyfc.qzz.io/py/Ncat.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "changeable": 1
+  },
+  {
+   "key": "量子",
+   "name": "影视 • 量子[直连]",
+   "type": 1,
+   "api": "https://lzzyapi.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "国产剧",
+    "香港剧",
+    "韩国剧",
+    "欧美剧",
+    "记录片",
+    "台湾剧",
+    "日本剧",
+    "海外剧",
+    "泰国剧",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫"
+   ]
+  },
+  {
+   "key": "非凡",
+   "name": "影视 • 非凡[直连]",
+   "type": 1,
+   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "searchable": 1,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "国产剧",
+    "香港剧",
+    "韩国剧",
+    "欧美剧",
+    "记录片",
+    "台湾剧",
+    "日本剧",
+    "海外剧",
+    "泰国剧",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫"
+   ]
+  },
+  {
+   "key": "xkyk_4k_pan",
+   "name": "影视 • 星光4K[直连]",
+   "type": 1,
+   "api": "https://xkykmovie.com/api/maccms",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "categories": [
+    "电影",
+    "电视剧",
+    "动漫",
+    "综艺",
+    "纪录片"
+   ]
+  },
+  {
+   "key": "天涯采集",
+   "name": "影视 • 天涯",
+   "type": 1,
+   "api": "http://tyyszy.com/api.php/provide/vod",
+   "style": {
+    "type": "rect",
+    "ratio": 1.33
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "playerType": 2
+  },
+  {
+   "key": "暴風",
+   "name": "影视 • 暴風[直连]",
+   "type": 1,
+   "api": "https://apibfzy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "zuidazy",
+   "name": "影视 • 最大",
+   "type": 1,
+   "api": "https://api.zuidapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "modu",
+   "name": "影视 • 魔都",
+   "type": 1,
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "wujin",
+   "name": "影视 • 无尽",
+   "type": 1,
+   "api": "https://api.wujinapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "索尼",
+   "name": "影视 • 索尼[直连]",
+   "type": 0,
+   "api": "https://suonizy.com/api.php/provide/vod/at/xml/",
+   "searchable": 1,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "国产剧",
+    "欧美剧",
+    "港剧",
+    "台剧",
+    "韩剧",
+    "日剧",
+    "泰剧",
+    "纪录片",
+    "海外剧",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫",
+    "影视解说"
+   ]
+  },
+  {
+   "key": "极速资源",
+   "name": "影视 • 极速[直连]",
+   "type": 1,
+   "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "categories": [
+    "欧美剧",
+    "香港剧",
+    "韩剧",
+    "日剧",
+    "马泰剧",
+    "动作片",
+    "爱情片",
+    "喜剧片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "记录片",
+    "动漫",
+    "内地剧",
+    "动画片",
+    "中国动漫",
+    "日本动漫",
+    " 欧美动漫",
+    "综艺",
+    "台湾剧",
+    "体育赛事",
+    "大陆综艺",
+    "日韩综艺",
+    "港台综艺",
+    "欧美综艺",
+    "灾难片",
+    "悬疑片",
+    "犯罪片",
+    "奇幻片",
+    "短剧"
+   ],
+   "header": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+   }
+  },
+  {
+   "key": "juliang",
+   "name": "影视 • 巨量",
+   "type": 1,
+   "api": "https://api.juliang.live/api/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "电影天堂",
+   "name": "影视 • 电影天堂",
+   "type": 1,
+   "api": "https://api.dyttcj.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "playerType": 2
+  },
+  {
+   "key": "玩偶",
+   "name": "玩偶 • 4K",
+   "type": 3,
+   "api": "csp_Wogg",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": {
+    "site": [
+     "https://www.wogg.live",
+     "https://woggpan.888484.xyz",
+     "https://wogg.xxooo.cf",
+     "https://woggpan.xxooo.cf"
+    ]
+   },
+   "timeout": 60
+  },
+  {
+   "key": "快映",
+   "name": "快映 • 4K",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": {
+    "site": [
+     "http://xsayang.fun",
+     "http://38.76.197.172:12521"
+    ]
+   },
+   "timeout": 60
+  },
+  {
+   "key": "红果短剧",
+   "name": "红果 • 短剧",
+   "type": 3,
+   "api": "https://qist.wyfc.qzz.io/py/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7.py",
+   "genre": "shortdrama"
+  },
+  {
+   "key": "七猫短剧",
+   "name": "七猫 • 短剧",
+   "type": 3,
+   "api": "csp_ShortQimao",
+   "genre": "shortdrama"
+  },
+  {
+   "key": "阿里云盘",
+   "name": "阿里 • 云盘",
+   "type": 3,
+   "api": "csp_PanAli",
+   "searchable": 0,
+   "filterable": 0,
+   "changeable": 0,
+   "style": {
+    "type": "list",
+    "ratio": 1.433
+   }
+  },
+  {
+   "key": "夸克网盘",
+   "name": "夸克 • 网盘",
+   "type": 3,
+   "api": "csp_PanQuark",
+   "searchable": 0,
+   "filterable": 0,
+   "changeable": 0,
+   "style": {
+    "type": "list",
+    "ratio": 1.433
+   }
+  },
+  {
+   "key": "盘搜",
+   "name": "盘搜 • 搜索",
+   "type": 3,
+   "api": "csp_PanSou",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "timeout": 60
+  },
+  {
+   "key": "觅盘",
+   "name": "觅盘 • 搜索",
+   "type": 3,
+   "api": "csp_MiPan",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "timeout": 60
+  },
+  {
+   "key": "88看球",
+   "name": "88 • 看球",
+   "type": 3,
+   "api": "csp_Sports88",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "style": {
+    "type": "list"
+   }
+  },
+  {
+   "key": "飞球体育",
+   "name": "飞球 • 体育",
+   "type": 3,
+   "api": "csp_SportsFeiqiu",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "style": {
+    "type": "list"
+   }
+  },
+  {
+   "key": "drpy_js_腾云驾雾",
+   "name": "官源 • 腾讯",
+   "type": 3,
+   "api": "https://qist.wyfc.qzz.io/js/%E8%85%BE%E4%BA%91%E9%A9%BE%E9%9B%BE.js"
+  },
+  {
+   "key": "drpy_js_奇珍异兽",
+   "name": "官源 • 爱奇艺",
+   "type": 3,
+   "api": "https://qist.wyfc.qzz.io/js/%E5%A5%87%E7%8F%8D%E5%BC%82%E5%85%BD.js"
+  },
+  {
+   "key": "drpy_js_优酷",
+   "name": "官源 • 优酷",
+   "type": 3,
+   "api": "https://qist.wyfc.qzz.io/js/%E4%BC%98%E9%85%B7.js"
+  },
+  {
+   "key": "drpy_js_百忙无果",
+   "name": "官源 • 芒果",
+   "type": 3,
+   "api": "https://qist.wyfc.qzz.io/js/%E7%99%BE%E5%BF%99%E6%97%A0%E6%9E%9C.js"
+  },
+  {
+   "key": "drpy_js_360影视",
+   "name": "官源 • 360",
+   "type": 3,
+   "api": "https://qist.wyfc.qzz.io/js/360%E5%BD%B1%E8%A7%86.js"
+  }
+ ],
+ "parses": [
+  {
+   "name": "盘古",
+   "type": 0,
+   "url": "https://www.playm3u8.cn/jiexi.php?url="
+  },
+  {
+   "name": "8090g",
+   "type": 0,
+   "url": "https://www.8090g.cn/?url="
+  },
+  {
+   "name": "CK",
+   "type": 0,
+   "url": "https://www.ckplayer.vip/jiexi/?url="
+  },
+  {
+   "name": "m3u8",
+   "type": 0,
+   "url": "https://jx.m3u8.tv/jiexi/?url="
+  },
+  {
+   "name": "云解",
+   "type": 0,
+   "url": "https://yparse.ik9.cc/index.php?url="
+  },
+  {
+   "name": "淘片",
+   "type": 0,
+   "url": "https://jx.yparse.com/index.php?url="
+  },
+  {
+   "name": "云解析",
+   "type": 0,
+   "url": "https://yparse.jn1.cc/index.php?url="
+  },
+  {
+   "name": "Json聚合",
+   "type": 3,
+   "url": "Demo"
+  }
+ ],
+ "flags": [
+  "youku",
+  "优酷",
+  "优 酷",
+  "优酷视频",
+  "qq",
+  "腾讯",
+  "腾 讯",
+  "腾讯视频",
+  "iqiyi",
+  "qiyi",
+  "奇艺",
+  "爱奇艺",
+  "爱 奇 艺",
+  "m1905",
+  "xigua",
+  "letv",
+  "leshi",
+  "乐视",
+  "乐 视",
+  "sohu",
+  "搜狐",
+  "搜 狐",
+  "搜狐视频",
+  "tudou",
+  "mgtv",
+  "芒果",
+  "imgo",
+  "芒果TV",
+  "芒 果 T V",
+  "bilibili",
+  "哔 哩",
+  "哔 哩 哔 哩",
+  "SPA",
+  "YuMi-vip",
+  "pptv",
+  "PPTV",
+  "ltnb",
+  "rx",
+  "SLYS4k",
+  "tucheng",
+  "BYGA",
+  "luanzi",
+  "dxzy",
+  "QEYSS",
+  "aliyun",
+  "AliS",
+  "122",
+  "chuangying",
+  "CL4K",
+  "xfyun",
+  "wuduzy",
+  "wasu",
+  "renrenmi",
+  "ppayun",
+  "haiwaikan",
+  "cool",
+  "dbm3u8",
+  "xmm",
+  "funshion",
+  "ruyi1080",
+  "ruyib1080"
+ ],
+ "doh": [
+  {
+   "name": "Google",
+   "url": "https://dns.google/dns-query",
+   "ips": [
+    "8.8.4.4",
+    "8.8.8.8"
+   ]
+  },
+  {
+   "name": "Cloudflare",
+   "url": "https://cloudflare-dns.com/dns-query",
+   "ips": [
+    "1.1.1.1",
+    "1.0.0.1",
+    "2606:4700:4700::1111",
+    "2606:4700:4700::1001"
+   ]
+  },
+  {
+   "name": "AdGuard",
+   "url": "https://dns.adguard.com/dns-query",
+   "ips": [
+    "94.140.14.140",
+    "94.140.14.141"
+   ]
+  },
+  {
+   "name": "DNSWatch",
+   "url": "https://resolver2.dns.watch/dns-query",
+   "ips": [
+    "84.200.69.80",
+    "84.200.70.40"
+   ]
+  },
+  {
+   "name": "Quad9",
+   "url": "https://dns.quad9.net/dns-query",
+   "ips": [
+    "9.9.9.9",
+    "149.112.112.112"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "name": "proxy",
+   "hosts": [
+    "mypikpak.com",
+    ".*workers.dev",
+    "www.cilixiong.com",
+    "*.t4tv.hz.cz",
+    "kuba222.com",
+    "mp4us.com",
+    "dydhhy.com",
+    "magicalsearch.top",
+    "api123.adys.app",
+    "raw.githubusercontent.com",
+    "googlevideo.com",
+    "cdn.v82u1l.com",
+    "cdn.iz8qkg.com",
+    "cdn.kin6c1.com",
+    "c.biggggg.com",
+    "c.olddddd.com",
+    "haiwaikan.com",
+    "www.histar.tv",
+    "youtube.com",
+    "uhibo.com",
+    ".*boku.*",
+    ".*nivod.*",
+    ".*ulivetv.*"
+   ]
+  },
+  {
+   "name": "磁力廣告",
+   "hosts": [
+    "magnet"
+   ],
+   "regex": [
+    "更多",
+    "社區",
+    "xuu",
+    "最新",
+    "最新",
+    "直播",
+    "更新",
+    "社区",
+    "有趣",
+    "有趣",
+    "英皇体育",
+    "全中文AV在线",
+    "澳门皇冠赌场",
+    "哥哥快来",
+    "美女荷官",
+    "裸聊",
+    "新片首发",
+    "UUE29"
+   ]
+  },
+  {
+   "name": "海外看",
+   "hosts": [
+    "haiwaikan"
+   ],
+   "regex": [
+    "8.16",
+    "8.1748",
+    "10.0099",
+    "10.3333",
+    "10.85",
+    "12.33",
+    "16.0599"
+   ]
+  },
+  {
+   "name": "索尼",
+   "hosts": [
+    "suonizy"
+   ],
+   "regex": [
+    "15.1666",
+    "15.2666"
+   ]
+  },
+  {
+   "name": "星星",
+   "hosts": [
+    "aws.ulivetv.net"
+   ],
+   "regex": [
+    "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:8,[\\s\\S]*?#EXT-X-DISCONTINUITY"
+   ]
+  },
+  {
+   "name": "量子广告",
+   "hosts": [
+    "vip.lz*",
+    "hd.lz*",
+    ".cdnlz",
+    ".cdnlz*",
+    "lzcdn*",
+    "v.lzcdn*"
+   ],
+   "regex": [
+    "#EXTINF.*?\\s+[a-z0-9]{18,}\\.ts",
+    "[a-z0-9]{18,}\\.ts\\s+",
+    "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF.*?\\s+[a-z0-9]{18,}\\.ts[\\s\\S]*?#EXT-X-DISCONTINUITY"
+   ]
+  },
+  {
+   "name": "非凡广告",
+   "hosts": [
+    "vip.ffzy",
+    "hd.ffzy",
+    ".ffzy*",
+    "super.ffzy",
+    "super.ffzy*",
+    "svipsvip.ffzy",
+    "*.ffzy*"
+   ],
+   "regex": [
+    "#EXT-X-DISCONTINUITY(?:\n.*?){8}\n#EXT-X-DISCONTINUITY",
+    "#EXT-X-DISCONTINUITY(?:\n(?!#EXT-X-DISCONTINUITY).*){10}\n#EXT-X-DISCONTINUITY"
+   ]
+  },
+  {
+   "name": "qihubf",
+   "hosts": [
+    "qihubf"
+   ],
+   "regex": [
+    "#EXT-X-DISCONTINUITY\\r*\\n*#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:2,[\\s\\S]*?#EXT-X-DISCONTINUITY\\r*\\n*#EXT-X-KEY:METHOD=AES-128",
+    "#EXT-X-DISCONTINUITY\\r*\\n*#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:2,[\\s\\S]*?#EXT-X-DISCONTINUITY"
+   ]
+  },
+  {
+   "name": "快看广告",
+   "hosts": [
+    "kuaikan"
+   ],
+   "regex": [
+    "#EXT-X-DISCONTINUITY\\r*\\n*#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:.*?,[\\s\\S]*?#EXT-X-DISCONTINUITY"
+   ]
+  },
+  {
+   "name": "U酷资源广告",
+   "hosts": [
+    "ukzy"
+   ],
+   "regex": [
+    "#EXT-X-DISCONTINUITY\\r*\\n*#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:.*?,[\\s\\S]*?#EXT-X-DISCONTINUITY"
+   ]
+  },
+  {
+   "name": "ikun资源",
+   "hosts": [
+    "bfikuncdn"
+   ],
+   "regex": [
+    "#EXT-X-DISCONTINUITY\\r*\\n*#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:.*?,[\\s\\S]*?#EXT-X-DISCONTINUITY"
+   ]
+  },
+  {
+   "name": "卧龙影视资源",
+   "hosts": [
+    "cdn.wl*"
+   ],
+   "regex": [
+    "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:.*?,[\\s\\S]*?#EXT-X-DISCONTINUITY"
+   ]
+  },
+  {
+   "name": "暴风广告",
+   "hosts": [
+    "bfzy",
+    "bfbfvip",
+    "bfengbf",
+    "baofeng",
+    "fengbao"
+   ],
+   "regex": [
+    "#EXTINF.*?\\s+.*?adjump.*?\\.ts\\s+"
+   ]
+  },
+  {
+   "name": "火山嗅探",
+   "hosts": [
+    "huoshan.com"
+   ],
+   "regex": [
+    "item_id="
+   ]
+  },
+  {
+   "name": "抖音嗅探",
+   "hosts": [
+    "douyin.com"
+   ],
+   "regex": [
+    "is_play_url="
+   ]
+  },
+  {
+   "name": "農民嗅探",
+   "hosts": [
+    "toutiaovod.com"
+   ],
+   "regex": [
+    "video/tos/cn"
+   ]
+  },
+  {
+   "name": "七新嗅探",
+   "hosts": [
+    "api.52wyb.com"
+   ],
+   "regex": [
+    "m3u8?pt=m3u8"
+   ]
+  },
+  {
+   "name": "夜市點擊",
+   "hosts": [
+    "yeslivetv.com"
+   ],
+   "script": [
+    "document.getElementsByClassName('vjs-big-play-button')[0].click()"
+   ]
+  },
+  {
+   "name": "毛驢點擊",
+   "hosts": [
+    "www.maolvys.com"
+   ],
+   "script": [
+    "document.getElementsByClassName('swal-buttonswal-button--confirm')[0].click()"
+   ]
+  }
+ ],
+ "ads": [
+  "mimg.0c1q0l.cn",
+  "www.googletagmanager.com",
+  "www.google-analytics.com",
+  "mc.usihnbcq.cn",
+  "mg.g1mm3d.cn",
+  "mscs.svaeuzh.cn",
+  "cnzz.hhttm.top",
+  "tp.vinuxhome.com",
+  "cnzz.mmstat.com",
+  "www.baihuillq.com",
+  "s23.cnzz.com",
+  "z3.cnzz.com",
+  "c.cnzz.com",
+  "stj.v1vo.top",
+  "z12.cnzz.com",
+  "img.mosflower.cn",
+  "tips.gamevvip.com",
+  "ehwe.yhdtns.com",
+  "xdn.cqqc3.com",
+  "www.jixunkyy.cn",
+  "sp.chemacid.cn",
+  "hm.baidu.com",
+  "s9.cnzz.com",
+  "z6.cnzz.com",
+  "um.cavuc.com",
+  "mav.mavuz.com",
+  "wofwk.aoidf3.com",
+  "z5.cnzz.com",
+  "xc.hubeijieshikj.cn",
+  "tj.tianwenhu.com",
+  "xg.gars57.cn",
+  "k.jinxiuzhilv.com",
+  "cdn.bootcss.com",
+  "ppl.xunzhuo123.com",
+  "xomk.jiangjunmh.top",
+  "img.xunzhuo123.com",
+  "z1.cnzz.com",
+  "s13.cnzz.com",
+  "xg.huataisangao.cn",
+  "z7.cnzz.com",
+  "xg.huataisangao.cn",
+  "z2.cnzz.com",
+  "s96.cnzz.com",
+  "q11.cnzz.com",
+  "thy.dacedsfa.cn",
+  "xg.whsbpw.cn",
+  "s19.cnzz.com",
+  "z8.cnzz.com",
+  "s4.cnzz.com",
+  "f5w.as12df.top",
+  "ae01.alicdn.com",
+  "www.92424.cn",
+  "k.wudejia.com",
+  "vivovip.mmszxc.top",
+  "qiu.xixiqiu.com",
+  "cdnjs.hnfenxun.com",
+  "cms.qdwght.com",
+  "iqiyi.hbuioo.com",
+  "vip.ffzyad.com",
+  "wan.51img1.com",
+  "https://lf1-cdn-tos.bytegoofy.com/obj/tos-cn-i-dy/455ccf9e8ae744378118e4bd289288dd",
+  "mimg.0c1q0l.cn",
+  "www.googletagmanager.com",
+  "www.google-analytics.com",
+  "mc.usihnbcq.cn",
+  "mg.g1mm3d.cn",
+  "mscs.svaeuzh.cn",
+  "cnzz.hhttm.top",
+  "tp.vinuxhome.com",
+  "cnzz.mmstat.com",
+  "www.baihuillq.com",
+  "s23.cnzz.com",
+  "z3.cnzz.com",
+  "c.cnzz.com",
+  "stj.v1vo.top",
+  "z12.cnzz.com",
+  "img.mosflower.cn",
+  "tips.gamevvip.com",
+  "ehwe.yhdtns.com",
+  "xdn.cqqc3.com",
+  "www.jixunkyy.cn",
+  "sp.chemacid.cn",
+  "hm.baidu.com",
+  "s9.cnzz.com",
+  "z6.cnzz.com",
+  "um.cavuc.com",
+  "mav.mavuz.com",
+  "wofwk.aoidf3.com",
+  "z5.cnzz.com",
+  "xc.hubeijieshikj.cn",
+  "tj.tianwenhu.com",
+  "xg.gars57.cn",
+  "k.jinxiuzhilv.com",
+  "cdn.bootcss.com",
+  "ppl.xunzhuo123.com",
+  "xomk.jiangjunmh.top",
+  "img.xunzhuo123.com",
+  "z1.cnzz.com",
+  "s13.cnzz.com",
+  "xg.huataisangao.cn",
+  "z7.cnzz.com",
+  "xg.huataisangao.cn",
+  "z2.cnzz.com",
+  "s96.cnzz.com",
+  "q11.cnzz.com",
+  "thy.dacedsfa.cn",
+  "xg.whsbpw.cn",
+  "s19.cnzz.com",
+  "z8.cnzz.com",
+  "s4.cnzz.com",
+  "f5w.as12df.top",
+  "ae01.alicdn.com",
+  "www.92424.cn",
+  "k.wudejia.com",
+  "vivovip.mmszxc.top",
+  "qiu.xixiqiu.com",
+  "cdnjs.hnfenxun.com",
+  "cms.qdwght.com"
+ ],
+ "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}"
+}
